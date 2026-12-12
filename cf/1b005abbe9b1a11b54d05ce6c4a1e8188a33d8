@@ -1,0 +1,48 @@
+code/fun-with-rust/src/main.rs
+  s_3fc19bc2ecf93c::t_f75db6dcc4b79f 1-26
+code/fun-with-rust/src/variables.rs
+  s_3fc19bc2ecf93c::t_f75db6dcc4b79f 1-12
+code/fun-with-rust/src/borrowing.rs
+  s_3fc19bc2ecf93c::t_f75db6dcc4b79f 1-15
+code/fun-with-rust/src/ownership.rs
+  s_3fc19bc2ecf93c::t_f75db6dcc4b79f 1-9
+CLAUDE.md
+  s_3fc19bc2ecf93c::t_36cb283068c47c 16,58,73,79,91
+README.md
+  s_3fc19bc2ecf93c::t_36cb283068c47c 16,31,79-81,84
+code/fun-with-rust/src/functions.rs
+  s_3fc19bc2ecf93c::t_f75db6dcc4b79f 1-21
+code/fun-with-rust/src/moves.rs
+  s_3fc19bc2ecf93c::t_f75db6dcc4b79f 1-11
+code/fun-with-rust/README.md
+  s_3fc19bc2ecf93c::t_c1ab3a427b5824 14-20
+  s_3fc19bc2ecf93c::t_f75db6dcc4b79f 36
+  s_3fc19bc2ecf93c::t_36cb283068c47c 1-13,21-35
+code/fun-with-rust/src/slices.rs
+  s_3fc19bc2ecf93c::t_f75db6dcc4b79f 1-13
+code/fun-with-rust/Cargo.toml
+  s_3fc19bc2ecf93c::t_36cb283068c47c 1-8
+code/fun-with-rust/Cargo.lock
+  s_3fc19bc2ecf93c::t_a66aa5bb4b4f39 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "cf1b005abbe9b1a11b54d05ce6c4a1e8188a33d8",
+  "prompts": {},
+  "humans": {
+    "h_b23a6a8439c0dd": {
+      "author": "unknown"
+    }
+  },
+  "sessions": {
+    "s_3fc19bc2ecf93c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26b07-4dab-74c3-8f52-b79a4dd8beee",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Nitesh Tiwari <nitiwari.dev@gmail.com>"
+    }
+  }
+}
