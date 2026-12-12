@@ -13,6 +13,7 @@ A polyglot mono-repo to help software engineers grow in length and breadth — T
 | [`agile/tdd/`](./agile/tdd) | Live TDD demos in Java with JUnit/Mockito/AssertJ — auth, checkout, generic |
 | [`dsa-kotlin/`](./dsa-kotlin) | Data structures & algorithms in Kotlin (Maven + JUnit5) |
 | [`code/fun-with-golang/`](./code/fun-with-golang) | Go-by-example walkthrough (see `GOLANG_EXAMPLE.md` for the checklist) |
+| [`code/fun-with-rust/`](./code/fun-with-rust) | Rust and Cargo fundamentals, from ownership to concurrency |
 | [`code/fun-with-kotlin/`](./code/fun-with-kotlin) | Functional-style Kotlin |
 | [`code/fun-with-python/`](./code/fun-with-python) | Dockerized Jupyter, GenAI labs (FFT/PEFT, ROUGE/BLEU), LLM playgrounds, CLI |
 | [`code/fun-with-typescript/`](./code/fun-with-typescript) | TS basics & pre-requisites |
@@ -27,6 +28,7 @@ A polyglot mono-repo to help software engineers grow in length and breadth — T
   - [x] tdd
 - [x] code
   - [x] fun-with-golang
+  - [ ] fun-with-rust
   - [x] fun-with-kotlin
   - [x] fun-with-python (Jupyter, GenAI labs, LLM setups)
   - [x] fun-with-typescript
@@ -74,6 +76,9 @@ mvn test --file code/fun-with-kotlin/pom.xml
 mvn test --file system-design/topics/pom.xml
 
 cd code/fun-with-golang && go test ./...
+
+# Rust
+cd code/fun-with-rust && cargo run
 ```
 
 CI (`.github/workflows/build-ci.yml`) is path-filtered — it only tests modules whose files changed in the PR. Markdown-only PRs skip CI.
