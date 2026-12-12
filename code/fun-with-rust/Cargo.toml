@@ -1,0 +1,8 @@
+[package]
+name = "fun-with-rust"
+version = "0.1.0"
+edition = "2021"
+description = "A hands-on Rust programming learning project"
+license = "MIT"
+
+[dependencies]

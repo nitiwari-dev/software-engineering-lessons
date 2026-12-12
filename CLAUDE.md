@@ -13,6 +13,7 @@ A polyglot **mono-repo of software-engineering lessons** — each top-level dire
 | `agile/tdd/` | TDD with JUnit/Mockito/AssertJ examples (auth, checkout, generic) | Java + Maven | `mvn test` |
 | `dsa-kotlin/` | Data structures & algorithms in Kotlin | Kotlin + Maven | `mvn test` |
 | `code/fun-with-golang/` | Go-by-example walkthrough; `app/`, `config/`, `helper/`, `intro/{basic,medium,hard}` | Go 1.17 + Viper/Zerolog | none yet |
+| `code/fun-with-rust/` | Rust learning project; Cargo package and ownership-first lesson outline | Rust + Cargo | `cargo test` |
 | `code/fun-with-kotlin/` | Functional-style Kotlin | Kotlin + Maven | `mvn test` |
 | `code/fun-with-python/` | Jupyter setup, GenAI labs (`src/genai/`), LLM playgrounds (`src/llms/`), CLI (`src/cli/`) | Python + Docker (Jupyter) | none |
 | `code/fun-with-typescript/` | TS basics & pre-requisites | TS | none |
@@ -54,6 +55,7 @@ mvn test --file system-design/topics/pom.xml
 
 # Go modules — from the module dir
 cd code/fun-with-golang && go test ./...
+cd code/fun-with-rust && cargo test
 cd system-design/utils && go test ./...
 
 # Aggregate (only tdd + dsa, as CI/hook does)
@@ -68,11 +70,13 @@ CI in `build-ci.yml` is path-filtered — it only runs `mvn test` for the module
 - **Markdown-only changes skip CI** (`paths-ignore: '**/*.md'`). Useful for docs PRs.
 - **Hooks ignore `.md` changes for tests too** in practice, because the Maven modules don't touch markdown — but the pre-commit always runs `mvn test` regardless; expect a ~minute on docs-only commits.
 - Go module uses **Go 1.17** (`code/fun-with-golang/go.mod`). Don't bump without a reason.
+- Keep Rust examples in `code/fun-with-rust/` as a standalone Cargo package; build with `cargo run` and test with `cargo test` from that directory.
 - Maven Java module targets **JDK 22** (CI setup). Local builds need JDK 22+ or Maven will fail.
 
 ## Quick orientation when asked to add something
 
 - "Add a Go example" → `code/fun-with-golang/intro/{basic,medium,hard}/` — wire into `intro/intro.go` if it dispatches. Check `GOLANG_EXAMPLE.md` for the topic checklist.
+- "Add a Rust example" → `code/fun-with-rust/src/` and follow the lesson sequence in its README.
 - "Add a DSA problem" → `dsa-kotlin/src/main/kotlin/` + matching test in `src/test/kotlin/`.
 - "Add a TDD lesson" → `agile/tdd/src/{main,test}/` under `auth/`, `checkout/`, or `generic/`.
 - "Add a system-design topic" → Java goes in `system-design/topics/`, Go utility in `system-design/utils/`.
